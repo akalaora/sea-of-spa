@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@1&family=Syncopate:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Futurism";
+  src: url("../fonts/Futurism-OTF/Futurism-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Futurism";
+  src: url("../fonts/Futurism-OTF/Futurism-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Futurism";
+  src: url("../fonts/Futurism-OTF/Futurism-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Futurism";
+  src: url("../fonts/Futurism-OTF/Futurism-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Futurism";
+  src: url("../fonts/Futurism-OTF/Futurism-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Hebrew override — applied automatically to all Hebrew characters */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Futurism-OTF/Futurism-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Futurism-OTF/Futurism-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Futurism-OTF/Futurism-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Futurism-OTF/Futurism-Bold.otf") format("opentype");
+  font-weight: 600 700;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Futurism-OTF/Futurism-Black.otf") format("opentype");
+  font-weight: 800 900;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Syncopate";
+  src: url("../fonts/Futurism-OTF/Futurism-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@font-face {
+  font-family: "Syncopate";
+  src: url("../fonts/Futurism-OTF/Futurism-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+0590-U+05FF, U+FB1D-U+FB4F;
+}
+
+@theme {
+  --font-sans: "Futurism", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Futurism", sans-serif;
+  --font-serif: "Futurism", sans-serif;
+  --font-futurism: "Futurism", sans-serif;
+  
+  --color-bg: #0a0a0a;
+  --color-text: #f5f5f5;
+  --color-muted: #888888;
+  --color-stroke: #1f1f1f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom glassmorphism for the card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+  color: transparent;
+}

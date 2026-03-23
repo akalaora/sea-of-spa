@@ -1,0 +1,117 @@
+{
+  "site": "Sea of Spa",
+  "sections": {
+    "hero": {
+      "nav": {
+        "brand": "SEA OF SPA_",
+        "menu": "תפריט"
+      },
+      "label": "[ ייצור קוסמטיקה מתקדם ]",
+      "title": "SEA OF SPA",
+      "subtitle": "משלב הרעיון ועד למוצר המוגמר על המדף. פורמולות מתקדמות מבוססות מינרלים מים המלח ותקינה בינלאומית GMP.",
+      "buttons": {
+        "primary": "צור קשר",
+        "secondary": "המוצרים שלנו"
+      },
+      "stats": [
+        { "number": "500+", "label": "מוצרים פותחו" },
+        { "number": "30+",  "label": "שנות ניסיון" },
+        { "number": "40+",  "label": "מדינות ייצוא" }
+      ]
+    },
+    "who_we_are": {
+      "label": "[ מי אנחנו ]",
+      "body": "המפעל מאחורי מותגי הקוסמטיקה המצליחים בעולם. מלווים אותך משלב הרעיון ועד למוצר המוגמר על המדף.",
+      "tagline": "ברוכים הבאים למסע שלנו"
+    },
+    "performance": {
+      "label": "[ 01 ]",
+      "title": "שותפים אסטרטגיים לצמיחה שלך",
+      "body": "מעטפת פתרונות של 360 מעלות — אנחנו לא רק מייצרים מוצרים, אנחנו בונים מותגים מנצחים. מהפורמולה ועד לאריזה, עיצוב ותקנון.",
+      "bullets": [
+        "פיתוח פורמולות מותאמות אישית",
+        "תקינה בינלאומית GMP",
+        "אריזה ועיצוב מוצר",
+        "ליווי רגולטורי מלא"
+      ]
+    },
+    "stats": {
+      "label": "[ What makes it special ]",
+      "title": "מה הופך אותנו למיוחדים",
+      "stat_number": "40%",
+      "stat_title": "שיפור מוכח בלחות העור",
+      "stat_body": "הפורמולות שלנו מכילות ריכוז גבוה של מינרלי ים המלח — המעניק שיפור של 40% בלחות העור לעומת מוצרים סטנדרטיים.",
+      "comparison": {
+        "baseline_label": "מוצר רגיל",
+        "baseline_value": "60%",
+        "product_label": "Sea of Spa Serum",
+        "product_value": "+40%",
+        "source": "[ IN VITRO STUDIES ]"
+      }
+    },
+    "whats_inside": {
+      "background_text": "What's Inside?",
+      "table_headers": ["INGREDIENT", "FORMULA", "FUNCTION"],
+      "ingredients": [
+        { "ingredient": "Dead Sea Minerals", "formula": "[MgCl₂·KCl·NaCl]",  "function": "Deep skin nourishment & cell renewal" },
+        { "ingredient": "Hyaluronic Acid",   "formula": "[C₁₄H₂₁NO₁₁]",      "function": "Intense hydration & wrinkle filling" },
+        { "ingredient": "Vitamin C",          "formula": "[C₆H₈O₆]",          "function": "Antioxidant protection & brightening" },
+        { "ingredient": "Argan Oil",           "formula": "[C₁₈H₃₄O₂]",       "function": "Nourishment & radiant skin barrier" }
+      ]
+    },
+    "products": {
+      "title": "סדרות המוצרים הפופולאריות שלנו",
+      "view_all": "צפה בהכל",
+      "filters": [
+        { "label": "שיער",        "count": 12 },
+        { "label": "עור",         "count": 20 },
+        { "label": "גוף",         "count": 15 },
+        { "label": "כל המוצרים", "count": 47 }
+      ],
+      "items": [
+        {
+          "title": "סרום מינרלים ים המלח",
+          "description": "סרום מרוכז עם מינרלים טבעיים לחידוש ולחות עמוקה",
+          "tag": "נמכר ביותר"
+        },
+        {
+          "title": "קרם לחות פרימיום",
+          "description": "פורמולה מתקדמת לעור רך ומוזן לאורך כל היום",
+          "tag": "חדש"
+        }
+      ]
+    },
+    "testimonials": {
+      "background_text": "Client Stories",
+      "label": "[ לקוחות מרוצים ]",
+      "title": "מה הלקוחות אומרים עלינו",
+      "items": [
+        {
+          "name": "שרה כהן",
+          "role": "מייסדת מותג קוסמטיקה",
+          "quote": "Sea of Spa הפכו את החלום שלי למציאות. הם ליוו אותי מהפורמולה הראשונה ועד לאריזה הסופית."
+        },
+        {
+          "name": "יעל לוי",
+          "role": "קניינת רשת קמעונאית",
+          "quote": "איכות המוצרים גבוהה יוצאת דופן, והצוות מקצועי ואמין. שותפות עסקית אמיתית."
+        },
+        {
+          "name": "נועה אבני",
+          "role": "יזמת בתחום הbrand",
+          "quote": "תוך חודשיים השקנו קו מוצרים שלם. המהירות והגמישות שלהם מדהימות."
+        }
+      ]
+    },
+    "footer": {
+      "brand": "SEA OF SPA",
+      "copyright": "© 2024 Sea of Spa. כל הזכויות שמורות.",
+      "columns": {
+        "אודות": ["הסיפור שלנו", "המפעל", "טכנולוגיה"],
+        "שירותים": ["פיתוח פורמולות", "ייצור", "אריזה"],
+        "צור קשר": ["info@seaofspa.com", "+972-3-000-0000", "ישראל"],
+        "עקוב אחרינו": ["Instagram", "LinkedIn", "Facebook"]
+      }
+    }
+  }
+}
